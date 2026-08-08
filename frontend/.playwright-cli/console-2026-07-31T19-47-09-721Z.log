@@ -1,0 +1,49 @@
+[   21575ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://c.tile.openstreetmap.org/6/53/27.png:0
+[   21592ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://b.tile.openstreetmap.org/6/53/26.png:0
+[   21592ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://b.tile.openstreetmap.org/6/52/27.png:0
+[   21592ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://c.tile.openstreetmap.org/6/54/26.png:0
+[   21592ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://a.tile.openstreetmap.org/6/54/27.png:0
+[   21592ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://a.tile.openstreetmap.org/6/53/28.png:0
+[   21592ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://a.tile.openstreetmap.org/6/52/26.png:0
+[   21592ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://c.tile.openstreetmap.org/6/52/28.png:0
+[   21592ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://b.tile.openstreetmap.org/6/54/28.png:0
+[   21602ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/favicon.ico:0
+[   78795ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://c.tile.openstreetmap.org/6/53/27.png:0
+[   78796ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://a.tile.openstreetmap.org/6/54/27.png:0
+[   78796ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://c.tile.openstreetmap.org/6/54/26.png:0
+[   78796ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://a.tile.openstreetmap.org/6/53/28.png:0
+[   78796ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://b.tile.openstreetmap.org/6/53/26.png:0
+[   78810ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://a.tile.openstreetmap.org/6/52/26.png:0
+[   78811ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://b.tile.openstreetmap.org/6/52/27.png:0
+[   78811ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://b.tile.openstreetmap.org/6/54/28.png:0
+[   78811ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://c.tile.openstreetmap.org/6/52/28.png:0
+[  208468ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[  210505ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  213570ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  216617ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  219676ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  222724ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  225788ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  228834ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  252064ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://a.tile.openstreetmap.org/6/54/27.png:0
+[  252067ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://b.tile.openstreetmap.org/6/53/26.png:0
+[  252067ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://c.tile.openstreetmap.org/6/53/27.png:0
+[  252067ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://b.tile.openstreetmap.org/6/52/27.png:0
+[  252067ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://b.tile.openstreetmap.org/6/54/28.png:0
+[  252067ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://c.tile.openstreetmap.org/6/54/26.png:0
+[  252079ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://a.tile.openstreetmap.org/6/53/28.png:0
+[  252079ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://a.tile.openstreetmap.org/6/52/26.png:0
+[  252080ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://c.tile.openstreetmap.org/6/52/28.png:0
+[  323020ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://127.0.0.1:5173/src/components/UploadAnalysis.vue?t=1785527552695:0
+[  323020ms] [ERROR] [vite] Failed to reload /src/components/UploadAnalysis.vue. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:881
+[  323020ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[  325067ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  328103ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  331140ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  334211ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  337268ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  340350ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  343410ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  346448ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  349494ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  352545ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034

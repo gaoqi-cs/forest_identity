@@ -1,0 +1,114 @@
+- main [ref=f1e3]:
+  - generic [ref=f1e4]:
+    - generic [ref=f1e9]:
+      - heading "林火识别与态势研判" [level=1] [ref=f1e10]
+      - paragraph [ref=f1e11]: 图像证据 · 地理定位 · 人工复核
+    - generic [ref=f1e12]: 像素规则基线 v1
+    - generic [ref=f1e18]:
+      - button "刷新事件" [ref=f1e19] [cursor=pointer]
+      - link "导出记录" [ref=f1e25] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/api/v1/events.csv
+  - region "系统统计" [ref=f1e29]:
+    - generic [ref=f1e30]: 2已建事件
+    - generic [ref=f1e31]: 2待复核
+    - generic [ref=f1e32]: 2高风险
+    - generic [ref=f1e33]: 0已确认
+    - generic [ref=f1e34]: 最后更新 2026/7/31 19:58:58
+  - generic [ref=f1e35]:
+    - region [ref=f1e36]:
+      - generic [ref=f1e37]:
+        - generic [ref=f1e38]:
+          - paragraph [ref=f1e39]: 新建研判
+          - heading "上传监测图像" [level=2] [ref=f1e40]
+        - generic [ref=f1e41]: 像素规则基线
+      - button "36827718a1b24459998c76034e0484e2.jpg JPG、PNG、WebP，最大 12 MB" [ref=f1e163] [cursor=pointer]:
+        - generic [ref=f1e47]: 36827718a1b24459998c76034e0484e2.jpg
+        - generic [ref=f1e48]: JPG、PNG、WebP，最大 12 MB
+      - button "Choose File" [ref=f1e49]
+      - generic [ref=f1e50]:
+        - generic [ref=f1e51]:
+          - text: 地点名称
+          - textbox "地点名称" [ref=f1e52]: 演示监测点
+        - generic [ref=f1e53]:
+          - generic [ref=f1e54]: 纬度
+          - textbox "纬度" [ref=f1e58]: "26.0745"
+        - generic [ref=f1e59]:
+          - generic [ref=f1e60]: 经度
+          - textbox "经度" [ref=f1e64]: "119.2965"
+      - button "开始识别并定位" [ref=f1e65] [cursor=pointer]
+      - paragraph [ref=f1e70]: 结果仅供辅助研判；请结合现场、气象与监管信息复核。
+    - region "林火事件地图" [ref=f1e71]:
+      - generic [ref=f1e72]:
+        - generic [ref=f1e73]:
+          - paragraph [ref=f1e74]: 空间态势
+          - heading "事件分布图" [level=2] [ref=f1e75]
+        - generic "风险图例" [ref=f1e76]:
+          - generic [ref=f1e77]: 高风险
+          - generic [ref=f1e79]: 中风险
+          - generic [ref=f1e81]: 低风险
+      - generic [ref=f1e83]:
+        - generic:
+          - generic:
+            - generic [ref=f1e85]:
+              - button "Zoom in" [ref=f1e86] [cursor=pointer]: +
+              - button "Zoom out" [ref=f1e87] [cursor=pointer]: −
+            - generic [ref=f1e88]:
+              - link "Leaflet" [ref=f1e89] [cursor=pointer]:
+                - /url: https://leafletjs.com
+              - text: "| © OpenStreetMap contributors"
+    - region "识别结果详情" [ref=f1e94]:
+      - generic [ref=f1e95]:
+        - generic [ref=f1e96]:
+          - paragraph [ref=f1e97]: "识别结果 #2"
+          - heading "演示监测点" [level=2] [ref=f1e170]
+        - generic [ref=f1e99]: 高风险
+      - img "带检测框的林火识别结果" [ref=f1e100]
+      - generic [ref=f1e101]:
+        - generic [ref=f1e102]:
+          - term [ref=f1e103]: 火焰候选
+          - definition [ref=f1e106]: 1 个区域
+        - generic [ref=f1e107]:
+          - term [ref=f1e108]: 烟雾候选
+          - definition [ref=f1e113]: 0 个区域
+        - generic [ref=f1e114]:
+          - term [ref=f1e115]: 最高置信度
+          - definition [ref=f1e123]: 84%
+        - generic [ref=f1e124]:
+          - term [ref=f1e125]: 识别方法
+          - definition [ref=f1e126]: 像素规则基线 v1
+      - generic [ref=f1e127]:
+        - button "确认事件" [ref=f1e128] [cursor=pointer]
+        - button "排除误报" [ref=f1e132] [cursor=pointer]
+  - region [ref=f1e137]:
+    - generic [ref=f1e138]:
+      - generic [ref=f1e139]:
+        - paragraph [ref=f1e140]: 事件台账
+        - heading "识别与复核记录" [level=2] [ref=f1e141]
+      - generic [ref=f1e142]: 2 条当前记录
+    - table [ref=f1e144]:
+      - rowgroup [ref=f1e145]:
+        - row [ref=f1e146]:
+          - columnheader "时间" [ref=f1e147]
+          - columnheader "地点" [ref=f1e148]
+          - columnheader "风险" [ref=f1e149]
+          - columnheader "置信度" [ref=f1e150]
+          - columnheader "识别依据" [ref=f1e151]
+          - columnheader "复核状态" [ref=f1e152]
+          - columnheader "定位" [ref=f1e153]
+      - rowgroup [ref=f1e154]:
+        - row [ref=f1e171] [cursor=pointer]:
+          - cell "2026/7/31 19:58:58" [ref=f1e172]
+          - cell "演示监测点" [ref=f1e173]
+          - cell "高" [ref=f1e174]
+          - cell "84%" [ref=f1e175]
+          - cell "火焰 1 / 烟雾 0" [ref=f1e176]
+          - cell "待复核" [ref=f1e177]
+          - cell "26.0745, 119.2965" [ref=f1e178]
+        - row [ref=f1e155] [cursor=pointer]:
+          - cell "2026/7/31 19:28:55" [ref=f1e156]
+          - cell "测试林区" [ref=f1e157]
+          - cell "高" [ref=f1e158]
+          - cell "84%" [ref=f1e159]
+          - cell "火焰 1 / 烟雾 0" [ref=f1e160]
+          - cell "待复核" [ref=f1e161]
+          - cell "26.0745, 119.2965" [ref=f1e162]

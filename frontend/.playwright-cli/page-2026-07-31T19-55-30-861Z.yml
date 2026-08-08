@@ -1,0 +1,73 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e9]:
+      - heading "林火识别与态势研判" [level=1] [ref=e10]
+      - paragraph [ref=e11]: 图像证据 · 地理定位 · 人工复核
+    - generic [ref=e12]: 正在连接识别服务
+    - generic [ref=e18]:
+      - button "刷新事件" [ref=e19] [cursor=pointer]
+      - link "导出记录" [ref=e25] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/api/v1/events.csv
+  - generic [ref=e29]:
+    - region [ref=e30]:
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - paragraph [ref=e33]: 新建研判
+          - heading "上传监测图像" [level=2] [ref=e34]
+        - generic [ref=e35]: 像素规则基线
+      - button "选择图像文件 JPG、PNG、WebP，最大 12 MB" [ref=e36] [cursor=pointer]:
+        - generic [ref=e41]: 选择图像文件
+        - generic [ref=e42]: JPG、PNG、WebP，最大 12 MB
+      - button "Choose File" [ref=e43]
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - text: 地点名称
+          - textbox "地点名称" [ref=e46]: 演示监测点
+        - generic [ref=e47]:
+          - generic [ref=e48]: 纬度
+          - textbox "纬度" [ref=e52]: "26.0745"
+        - generic [ref=e53]:
+          - generic [ref=e54]: 经度
+          - textbox "经度" [ref=e58]: "119.2965"
+      - button "开始识别并定位" [ref=e59] [cursor=pointer]
+      - paragraph [ref=e64]: 结果仅供辅助研判；请结合现场、气象与监管信息复核。
+    - region "林火事件地图" [ref=e65]:
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - paragraph [ref=e68]: 空间态势
+          - heading "事件分布图" [level=2] [ref=e69]
+        - generic "风险图例" [ref=e70]:
+          - generic [ref=e71]: 高风险
+          - generic [ref=e73]: 中风险
+          - generic [ref=e75]: 低风险
+      - generic [ref=e77]:
+        - generic:
+          - generic:
+            - generic [ref=e78]:
+              - button "Zoom in" [ref=e79] [cursor=pointer]: +
+              - button "Zoom out" [ref=e80] [cursor=pointer]: −
+            - generic [ref=e81]:
+              - link "Leaflet" [ref=e82] [cursor=pointer]:
+                - /url: https://leafletjs.com
+              - text: "| © OpenStreetMap contributors"
+    - region "识别结果详情" [ref=e87]:
+      - paragraph [ref=e96]: 上传图像或选择地图事件以查看识别依据。
+  - region [ref=e97]:
+    - generic [ref=e98]:
+      - generic [ref=e99]:
+        - paragraph [ref=e100]: 事件台账
+        - heading "识别与复核记录" [level=2] [ref=e101]
+      - generic [ref=e102]: 0 条当前记录
+    - table [ref=e104]:
+      - rowgroup [ref=e105]:
+        - row [ref=e106]:
+          - columnheader "时间" [ref=e107]
+          - columnheader "地点" [ref=e108]
+          - columnheader "风险" [ref=e109]
+          - columnheader "置信度" [ref=e110]
+          - columnheader "识别依据" [ref=e111]
+          - columnheader "复核状态" [ref=e112]
+          - columnheader "定位" [ref=e113]
+      - rowgroup [ref=e114]:
+        - row [ref=e115] [cursor=pointer]:
+          - cell "尚无事件。上传图像后将在这里形成可追溯记录。" [ref=e116]
